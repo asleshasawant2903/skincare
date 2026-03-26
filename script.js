@@ -39,7 +39,7 @@ var tl3 = gsap.timeline({
     start: "0% 85%",
     end: "bottom top",   // scroll until the next section starts
     scrub: 1,
-    markers: true
+    // markers: true
   }
 });
 
