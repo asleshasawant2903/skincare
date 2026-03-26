@@ -18,7 +18,7 @@ var tl2 = gsap.timeline({
     start: "0% 85%",  //first value is top 0% of the productpage  //second value is scrollstart 
     end: "10% 50%",   //first value is top10% of productpage //second value is 50% of 
     scrub: 1,        // 👈 smooth scroll up & down
-    markers: true
+    // markers: true
   }
 });
 
